@@ -1,0 +1,5 @@
+Entity Name,Level,Material,LenX,LenY,LenZ,X,Y,Z
+Wall,0,,5000mm,300mm,2500mm,0mm,0mm,0mm
+Cabinet,1,,1000mm,500mm,800mm,100mm,0mm,0mm
+BackPlank,2,wood,1000mm,20mm,300mm,0mm,0mm,0mm
+TopPlank,2,wood,1000mm,20mm,300mm,0mm,0mm,400mmpython -m pip install flask
